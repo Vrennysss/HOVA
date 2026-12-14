@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HOVA</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%230A0A0A'/%3E%3Ccircle cx='24' cy='24' r='17' fill='none' stroke='white' stroke-width='3.4'/%3E%3Ccircle cx='24' cy='24' r='9' fill='none' stroke='white' stroke-width='4.4'/%3E%3Ccircle cx='24' cy='24' r='3.2' fill='%23FF2D8A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600;700&family=IBM+Plex+Sans+Condensed:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/flash.css">
+<link rel="stylesheet" href="/ops.css">
+<link rel="stylesheet" href="/vault.css">
+</head>
+<body>
+<div class="shell">
+<div class="menubar" id="menubar">
+  <button class="mb" data-m="file" type="button">Файл</button><button class="mb" data-m="view" type="button">Вид</button><button class="mb" data-m="drive" type="button">Привод</button><button class="mb" data-m="tape" type="button">Кассеты</button><button class="mb" data-m="help" type="button">Справка</button>
+  <span class="ttl">HOVA — Фонд сохранения информации</span><span class="grow pywebview-drag-region" id="mdrag"></span>
+  <label class="msearch"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><input type="text" id="msearch" placeholder="Найти файл в фонде" aria-label="Поиск по каталогу" autocomplete="off"><kbd>Ctrl K</kbd></label>
+  <div class="winctl" id="winctl" hidden>
+    <button type="button" data-w="min" aria-label="Свернуть" title="Свернуть"><svg viewBox="0 0 12 12"><path d="M1.5 6h9"/></svg></button>
+    <button type="button" data-w="max" aria-label="Развернуть" title="Развернуть"><svg viewBox="0 0 12 12"><rect x="1.8" y="1.8" width="8.4" height="8.4"/></svg></button>
+    <button type="button" data-w="close" class="x" aria-label="Закрыть" title="Закрыть"><svg viewBox="0 0 12 12"><path d="M2 2l8 8M10 2l-8 8"/></svg></button>
+  </div>
+</div>
+<div class="app">
+  <aside class="side">
+    <button class="brand" data-act="about" title="О программе" type="button">
+      <svg viewBox="0 0 48 48" role="img" aria-label="HOVA" fill="none">
+        <circle cx="24" cy="24" r="19.5" stroke="currentColor" stroke-width="3.4"/>
+        <circle cx="24" cy="24" r="10.5" stroke="currentColor" stroke-width="5"/>
+        <circle cx="24" cy="24" r="3.4" style="fill:var(--accent)"/>
+        <path d="M24 19.6V17.6M27.8 26.2l1.7 1M20.2 26.2l-1.7 1" style="stroke:var(--accent)" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <div><b>HOVA</b><span>find, collect, save</span></div>
+    </button>
+    <nav class="nav" id="nav" aria-label="Разделы"></nav>
+    <div class="bgp" id="jobbar" hidden role="status" aria-live="polite">
+      <div class="bgp-h"><span class="bgp-dot"></span><b id="jobname">Идёт задание</b></div>
+      <div class="meter"><i id="jobfill" style="width:0"></i></div>
+      <div class="bgp-t" id="jobtxt"></div>
+      <div class="bgp-b"><button id="jobopen" type="button">Открыть</button><button id="jobstop" type="button" hidden>Остановить после сеанса</button></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <div class="toprow">
+        <h1 id="title">Фонд</h1>
+        <button class="btn sm" id="eject"><svg class="ic" viewBox="0 0 24 24"><path d="M5 15h14L12 5zM5 19h14"/></svg>Извлечь кассету</button>
+        <button class="iconbtn" id="theme" aria-label="Сменить тему"><svg class="ic" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
+      </div>
+      <div class="telem" id="telem" aria-label="Состояние привода и кассеты">
+        <section class="tblk" id="tb-drive" data-act="go" data-v="drive" title="Открыть раздел «Привод»">
+          <div class="thd"><svg class="ic" viewBox="0 0 24 24"><path d="M4 5h16v6H4zM4 13h16v6H4zM8 8h.01M8 16h.01"/></svg><span>Привод</span><span class="tdev" id="t-drive">&nbsp;</span><span class="tst"><span class="dot warn" id="t-dot"></span><span id="t-state">—</span></span></div>
+          <div class="tgrid g4">
+            <div class="tm"><small><svg class="ic" viewBox="0 0 24 24"><path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0z"/></svg>Температура</small><b id="t-temp">—</b><span class="sub"><svg class="sp" id="t-tsp" viewBox="0 0 70 16" preserveAspectRatio="none"></svg></span></div>
+            <div class="tm"><small><svg class="ic" viewBox="0 0 24 24"><path d="M4 16a8 8 0 1 1 16 0M12 16l4-5"/></svg>Скорость</small><b id="t-speed">—</b><span class="sub"><svg class="sp" id="t-ssp" viewBox="0 0 70 16" preserveAspectRatio="none"></svg></span></div>
+            <div class="tm"><small><svg class="ic" viewBox="0 0 24 24"><path d="M12 7v5l3 2M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0"/></svg>Наработка</small><b id="t-hours">—</b><span class="sub" id="t-hourssub">&nbsp;</span></div>
+            <div class="tm"><small><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg>TapeAlert</small><b id="t-alert">—</b><span class="sub" id="t-alertsub">&nbsp;</span></div>
+          </div>
+        </section>
+        <section class="tblk" id="tb-cass" data-act="go" data-v="tapes" title="Открыть раздел «Кассеты»">
+          <div class="thd"><svg class="ic" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM9 12h.01M15 12h.01M8 18l1.5-3h5L16 18"/></svg><span>Кассета</span><span class="tdev ser" id="t-cartsub">&nbsp;</span></div>
+          <div class="tgrid g3">
+            <div class="tm"><small><svg class="ic" viewBox="0 0 24 24"><path d="M4 4h8l8 8-8 8-8-8zM8 8h.01"/></svg>Метка</small><b class="ser" id="t-cart">—</b><span class="sub" id="t-cartser">&nbsp;</span></div>
+            <div class="tm"><small><svg class="ic" viewBox="0 0 24 24"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>Свободно</small><b id="t-free">—</b><span class="sub" id="t-freesub">&nbsp;</span></div>
+            <div class="tm"><small><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-6-5.5-6-11a6 6 0 1 1 12 0c0 5.5-6 11-6 11zM12 10h.01"/></svg>Позиция</small><b id="t-pos">—</b><span class="sub" id="t-possub">объект</span></div>
+          </div>
+        </section>
+      </div>
+    </header>
+    <div class="banner" id="envbar" hidden></div>
+
+    <main class="content">
+      <section class="view" id="v-fund"></section>
+      <section class="view" id="v-write" hidden></section>
+      <section class="view" id="v-catalog" hidden></section>
+      <section class="view" id="v-restore" hidden></section>
+      <section class="view" id="v-series" hidden></section>
+      <section class="view" id="v-tapes" hidden></section>
+      <section class="view" id="v-drive" hidden></section>
+      <section class="view" id="v-flash" hidden></section>
+      <section class="view" id="v-run" hidden></section>
+      <section class="view" id="v-log" hidden></section>
+      <section class="view" id="v-settings" hidden></section>
+    </main>
+    <footer class="statusbar">
+      <span class="sb-name">Фонд сохранения информации</span>
+      <span class="sb-sep"></span><span id="foot-cat">каталог</span>
+      <span class="sb-sep"></span><button class="sb-usb" id="sb-usb" type="button" title="Флешки для копий каталога"><span class="u"><i id="sb-ua"></i><i id="sb-ub"></i></span><span id="sb-usbtxt">Флешки не подключены</span></button>
+      <span class="sb-sep"></span><button class="sb-btn sb-ver" data-act="about" title="О программе"><span id="foot-ver">версия</span></button>
+      <span class="sb-grow"></span>
+      <button class="sb-btn" id="quit" title="Закрыть программу и освободить привод"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3v8M6.5 6.5a8 8 0 1 0 11 0"/></svg>Выйти</button>
+    </footer>
+  </div>
+</div>
+</div>
+<dialog id="dlg"></dialog>
+<dialog id="vdlg" aria-label="Версии файла"></dialog>
+<dialog id="about" aria-label="О программе"></dialog>
+<dialog id="pass" aria-label="Паспорт кассеты"></dialog>
+<div class="toast" id="toast" hidden></div>
+<script src="/flash.js"></script>
+<script src="/app.js"></script>
+<script src="/ops.js"></script>
+<script src="/shell.js"></script>
+</body>
+</html>

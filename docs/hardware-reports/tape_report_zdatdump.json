@@ -1,0 +1,1626 @@
+{
+  "device_path": "\\\\.\\Tape0",
+  "collected_at": "2026-11-01T12:13:51",
+  "inquiry": {
+    "peripheral_device_type": 1,
+    "vendor": "HP",
+    "product": "Ultrium 6-SCSI",
+    "revision": "25LS",
+    "serial": "HUJ6477BD8"
+  },
+  "unit_ready": {
+    "ready": false,
+    "sense": {
+      "key": 6,
+      "asc": 40,
+      "ascq": 0
+    }
+  },
+  "supported_log_pages": [
+    "0x00",
+    "0x02",
+    "0x03",
+    "0x0C",
+    "0x0D",
+    "0x11",
+    "0x12",
+    "0x13",
+    "0x14",
+    "0x15",
+    "0x16",
+    "0x17",
+    "0x1B",
+    "0x2E",
+    "0x30",
+    "0x31",
+    "0x32",
+    "0x34",
+    "0x35",
+    "0x3E"
+  ],
+  "tapealert_active": [],
+  "log_pages": {
+    "0x02 Write error counters": {
+      "page": 2,
+      "params": [
+        {
+          "code": 0,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 1,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 2,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 3,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 4,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 5,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 6,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        }
+      ],
+      "raw_hex": "020000380000600400000000000160040000000000026004000000000003600400000000000460040000000000056004000000000006600400000000"
+    },
+    "0x03 Read error counters": {
+      "page": 3,
+      "params": [
+        {
+          "code": 0,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 1,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 2,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 3,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 4,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 5,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 6,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        }
+      ],
+      "raw_hex": "030000380000600400000000000160040000000000026004000000000003600400000000000460040000000000056004000000000006600400000000"
+    },
+    "0x0C Sequential-access device": {
+      "page": 12,
+      "params": [
+        {
+          "code": 0,
+          "control": 32,
+          "length": 8,
+          "value": 0
+        },
+        {
+          "code": 1,
+          "control": 32,
+          "length": 8,
+          "value": 0
+        },
+        {
+          "code": 2,
+          "control": 32,
+          "length": 8,
+          "value": 0
+        },
+        {
+          "code": 3,
+          "control": 32,
+          "length": 8,
+          "value": 0
+        },
+        {
+          "code": 4,
+          "control": 32,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 5,
+          "control": 32,
+          "length": 4,
+          "value": 2624517
+        },
+        {
+          "code": 6,
+          "control": 32,
+          "length": 4,
+          "value": 99008
+        },
+        {
+          "code": 7,
+          "control": 32,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 8,
+          "control": 32,
+          "length": 4,
+          "value": 418
+        },
+        {
+          "code": 256,
+          "control": 0,
+          "length": 8,
+          "value": 0
+        },
+        {
+          "code": 32768,
+          "control": 0,
+          "length": 8,
+          "value": 52254
+        },
+        {
+          "code": 32769,
+          "control": 0,
+          "length": 8,
+          "value": 60
+        }
+      ],
+      "raw_hex": "0c00007c00002008000000000000000000012008000000000000000000022008000000000000000000032008000000000000000000042004000000000005200400280c0500062004000182c0000720040000000000082004000001a201000008000000000000000080000008000000000000cc1e80010008000000000000003c"
+    },
+    "0x0D Temperature": {
+      "page": 13,
+      "params": [
+        {
+          "code": 0,
+          "control": 67,
+          "length": 2,
+          "value": 44
+        },
+        {
+          "code": 1,
+          "control": 67,
+          "length": 2,
+          "value": 255
+        }
+      ],
+      "raw_hex": "0d00000c00004302002c0001430200ff"
+    },
+    "0x11 DT device status": {
+      "page": 17,
+      "params": [
+        {
+          "code": 0,
+          "control": 3,
+          "length": 4,
+          "value": 555155585
+        },
+        {
+          "code": 1,
+          "control": 3,
+          "length": 2,
+          "value": 16
+        },
+        {
+          "code": 2,
+          "control": 3,
+          "length": 8,
+          "value": 0
+        },
+        {
+          "code": 3,
+          "control": 3,
+          "length": 12,
+          "hex": "000000000000000000000000"
+        },
+        {
+          "code": 257,
+          "control": 3,
+          "length": 24,
+          "hex": "000000000000000051402ec0014004f451402ec0014004f6"
+        },
+        {
+          "code": 258,
+          "control": 3,
+          "length": 24,
+          "hex": "3b0000010000000151402ec0014004f551402ec0014004f6"
+        },
+        {
+          "code": 259,
+          "control": 3,
+          "length": 24,
+          "hex": "000000000000000000000000000000000000000000000000"
+        },
+        {
+          "code": 260,
+          "control": 3,
+          "length": 24,
+          "hex": "020000000000000000000000000000000000000000000000"
+        },
+        {
+          "code": 32768,
+          "control": 3,
+          "length": 6,
+          "value": 36382676418566
+        },
+        {
+          "code": 32771,
+          "control": 3,
+          "length": 8,
+          "value": 0
+        },
+        {
+          "code": 32784,
+          "control": 3,
+          "length": 8,
+          "value": 72057594037927936
+        },
+        {
+          "code": 41217,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 41218,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 45313,
+          "control": 3,
+          "length": 16,
+          "hex": "00000000000000000000000000000000"
+        },
+        {
+          "code": 45314,
+          "control": 3,
+          "length": 16,
+          "hex": "00000000000000000000000000000000"
+        }
+      ],
+      "raw_hex": "110000f400000304211700810001030200100002030800000000000000000003030c00000000000000000000000001010318000000000000000051402ec0014004f451402ec0014004f6010203183b0000010000000151402ec0014004f551402ec0014004f6010303180000000000000000000000000000000000000000000000000104031802000000000000000000000000000000000000000000000080000306211700810006800303080000000000000000801003080100000000000000a101030400000000a102030400000000b101031000000000000000000000000000000000b102031000000000000000000000000000000000"
+    },
+    "0x14 Device statistics": {
+      "page": 20,
+      "params": [
+        {
+          "code": 0,
+          "control": 3,
+          "length": 4,
+          "value": 60
+        },
+        {
+          "code": 1,
+          "control": 3,
+          "length": 4,
+          "value": 2
+        },
+        {
+          "code": 2,
+          "control": 3,
+          "length": 4,
+          "value": 214
+        },
+        {
+          "code": 3,
+          "control": 3,
+          "length": 4,
+          "value": 14
+        },
+        {
+          "code": 4,
+          "control": 3,
+          "length": 4,
+          "value": 40906
+        },
+        {
+          "code": 5,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 6,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 7,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 8,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 9,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 10,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 11,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 12,
+          "control": 3,
+          "length": 4,
+          "value": 25
+        },
+        {
+          "code": 13,
+          "control": 3,
+          "length": 4,
+          "value": 1681
+        },
+        {
+          "code": 14,
+          "control": 3,
+          "length": 4,
+          "value": 6
+        },
+        {
+          "code": 15,
+          "control": 3,
+          "length": 4,
+          "value": 32
+        },
+        {
+          "code": 16,
+          "control": 3,
+          "length": 8,
+          "value": 3073000
+        },
+        {
+          "code": 17,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 18,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 19,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 20,
+          "control": 3,
+          "length": 2,
+          "value": 145
+        },
+        {
+          "code": 21,
+          "control": 3,
+          "length": 2,
+          "value": 1
+        },
+        {
+          "code": 22,
+          "control": 3,
+          "length": 8,
+          "value": 0
+        },
+        {
+          "code": 23,
+          "control": 3,
+          "length": 8,
+          "value": 0
+        },
+        {
+          "code": 64,
+          "control": 1,
+          "length": 10,
+          "hex": "48554a36343737424438"
+        },
+        {
+          "code": 65,
+          "control": 1,
+          "length": 10,
+          "hex": "48554a36343737424438"
+        },
+        {
+          "code": 128,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 129,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 4096,
+          "control": 3,
+          "length": 48,
+          "hex": "000046000000000000004601000000000000580000000038000058010000000000005a0000000c8a00005a0100000000"
+        }
+      ],
+      "raw_hex": "1400011e000003040000003c000103040000000200020304000000d6000303040000000e0004030400009fca00050304000000000006030400000000000703040000000000080304000000000009030400000000000a030400000000000b030400000000000c030400000019000d030400000691000e030400000006000f0304000000200010030800000000002ee3e80011030200000012030200000013030200000014030200910015030200010016030800000000000000000017030800000000000000000040010a48554a363437374244380041010a48554a3634373742443800800302000000810302000010000330000046000000000000004601000000000000580000000038000058010000000000005a0000000c8a00005a0100000000"
+    },
+    "0x17 Volume statistics": {
+      "page": 23,
+      "params": [
+        {
+          "code": 0,
+          "control": 3,
+          "length": 2,
+          "value": 1
+        },
+        {
+          "code": 1,
+          "control": 3,
+          "length": 4,
+          "value": 1
+        },
+        {
+          "code": 2,
+          "control": 3,
+          "length": 8,
+          "value": 0
+        },
+        {
+          "code": 3,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 4,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 5,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 6,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 7,
+          "control": 3,
+          "length": 8,
+          "value": 0
+        },
+        {
+          "code": 8,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 9,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 12,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 13,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 14,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 15,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 16,
+          "control": 3,
+          "length": 8,
+          "value": 0
+        },
+        {
+          "code": 17,
+          "control": 3,
+          "length": 8,
+          "value": 0
+        },
+        {
+          "code": 18,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 19,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 20,
+          "control": 3,
+          "length": 8,
+          "value": 9362
+        },
+        {
+          "code": 21,
+          "control": 3,
+          "length": 8,
+          "value": 9362
+        },
+        {
+          "code": 22,
+          "control": 3,
+          "length": 4,
+          "value": 2620446
+        },
+        {
+          "code": 23,
+          "control": 3,
+          "length": 4,
+          "value": 103077
+        },
+        {
+          "code": 64,
+          "control": 1,
+          "length": 10,
+          "hex": "4554395556344e48364c"
+        },
+        {
+          "code": 65,
+          "control": 1,
+          "length": 8,
+          "value": 5131360578336866865
+        },
+        {
+          "code": 66,
+          "control": 1,
+          "length": 32,
+          "hex": "2020202020202020202020202020202020202020202020202020202020202020"
+        },
+        {
+          "code": 67,
+          "control": 1,
+          "length": 8,
+          "value": 5278866513604911136
+        },
+        {
+          "code": 68,
+          "control": 1,
+          "length": 4,
+          "value": 808923191
+        },
+        {
+          "code": 69,
+          "control": 1,
+          "length": 9,
+          "hex": "556c747269756d2d36"
+        },
+        {
+          "code": 70,
+          "control": 1,
+          "length": 8,
+          "value": 3616444601011810866
+        },
+        {
+          "code": 128,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 129,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 130,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 257,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 258,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 512,
+          "control": 3,
+          "length": 12,
+          "hex": "0b0000000000ffffffffffff"
+        },
+        {
+          "code": 513,
+          "control": 3,
+          "length": 12,
+          "hex": "0b0000000000ffffffffffff"
+        },
+        {
+          "code": 514,
+          "control": 3,
+          "length": 8,
+          "value": 504403158268115998
+        },
+        {
+          "code": 515,
+          "control": 3,
+          "length": 8,
+          "value": 504403162560462847
+        },
+        {
+          "code": 768,
+          "control": 3,
+          "length": 176,
+          "hex": "2b000000485020202020202048554a36343737424438202020202020202020202020202020202020202020202b000001485020202020202000000000000000000000000000000000202020202020202020202020202020202b000002485020202020202000000000000000000000000000000000202020202020202020202020202020202b00000348502020202020200000000000000000000000000000000020202020202020202020202020202020"
+        },
+        {
+          "code": 61440,
+          "control": 3,
+          "length": 2,
+          "value": 1
+        }
+      ],
+      "raw_hex": "17000235000003020001000103040000000100020308000000000000000000030304000000000004030200000005030200000006030200000007030800000000000000000008030400000000000903020000000c03020000000d03020000000e030400000000000f030400000000001003080000000000000000001103080000000000000000001203020000001303020000001403080000000000002492001503080000000000002492001603040027fc1e00170304000192a50040010a4554395556344e48364c0041010847364142463642310042012020202020202020202020202020202020202020202020202020202020202020200043010849424d2020202020004401043037303700450109556c747269756d2d36004601083230313431303232008003020000008103020000008203020000010103040000000001020304000000000200030c0b0000000000ffffffffffff0201030c0b0000000000ffffffffffff02020308070000000027fc1e0203030807000000ffffffff030003b02b000000485020202020202048554a36343737424438202020202020202020202020202020202020202020202b000001485020202020202000000000000000000000000000000000202020202020202020202020202020202b000002485020202020202000000000000000000000000000000000202020202020202020202020202020202b00000348502020202020200000000000000000000000000000000020202020202020202020202020202020f00003020001"
+    },
+    "0x1B Data compression": {
+      "page": 27,
+      "params": [
+        {
+          "code": 0,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 1,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 2,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 3,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 4,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 5,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 6,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 7,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 8,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 9,
+          "control": 3,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 256,
+          "control": 3,
+          "length": 2,
+          "value": 0
+        }
+      ],
+      "raw_hex": "1b00005200000302000000010302000000020304000000000003030400000000000403040000000000050304000000000006030400000000000703040000000000080304000000000009030400000000010003020000"
+    },
+    "0x2E TapeAlert": {
+      "page": 46,
+      "params": [
+        {
+          "code": 1,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 2,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 3,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 4,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 5,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 6,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 7,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 8,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 9,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 10,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 11,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 12,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 13,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 14,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 15,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 16,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 17,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 18,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 19,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 20,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 21,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 22,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 23,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 24,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 25,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 26,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 27,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 28,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 29,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 30,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 31,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 32,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 33,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 34,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 35,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 36,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 37,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 38,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 39,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 40,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 41,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 42,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 43,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 44,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 45,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 46,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 47,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 48,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 49,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 50,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 51,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 52,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 53,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 54,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 55,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 56,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 57,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 58,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 59,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 60,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 61,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 62,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 63,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        },
+        {
+          "code": 64,
+          "control": 96,
+          "length": 1,
+          "value": 0
+        }
+      ],
+      "raw_hex": "2e000140000160010000026001000003600100000460010000056001000006600100000760010000086001000009600100000a600100000b600100000c600100000d600100000e600100000f6001000010600100001160010000126001000013600100001460010000156001000016600100001760010000186001000019600100001a600100001b600100001c600100001d600100001e600100001f6001000020600100002160010000226001000023600100002460010000256001000026600100002760010000286001000029600100002a600100002b600100002c600100002d600100002e600100002f6001000030600100003160010000326001000033600100003460010000356001000036600100003760010000386001000039600100003a600100003b600100003c600100003d600100003e600100003f6001000040600100"
+    },
+    "0x30 Tape usage (vendor)": {
+      "page": 48,
+      "params": [
+        {
+          "code": 1,
+          "control": 64,
+          "length": 4,
+          "value": 1
+        },
+        {
+          "code": 2,
+          "control": 64,
+          "length": 8,
+          "value": 0
+        },
+        {
+          "code": 3,
+          "control": 64,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 4,
+          "control": 64,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 5,
+          "control": 64,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 6,
+          "control": 64,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 7,
+          "control": 64,
+          "length": 8,
+          "value": 0
+        },
+        {
+          "code": 8,
+          "control": 64,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 9,
+          "control": 64,
+          "length": 2,
+          "value": 0
+        }
+      ],
+      "raw_hex": "30000048000140040000000100024008000000000000000000034004000000000004400200000005400200000006400200000007400800000000000000000008400400000000000940020000"
+    },
+    "0x31 Tape capacity (vendor)": {
+      "page": 49,
+      "params": [
+        {
+          "code": 1,
+          "control": 96,
+          "length": 4,
+          "value": 2499053
+        },
+        {
+          "code": 2,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 3,
+          "control": 96,
+          "length": 4,
+          "value": 2499053
+        },
+        {
+          "code": 4,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 5,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 6,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 7,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 8,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        }
+      ],
+      "raw_hex": "3100004000016004002621ed000260040000000000036004002621ed00046004000000000005600400000000000660040000000000076004000000000008600400000000"
+    },
+    "0x32 Data compression (vendor)": {
+      "page": 50,
+      "params": [
+        {
+          "code": 0,
+          "control": 96,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 1,
+          "control": 96,
+          "length": 2,
+          "value": 0
+        },
+        {
+          "code": 2,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 3,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 4,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 5,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 6,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 7,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 8,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        },
+        {
+          "code": 9,
+          "control": 96,
+          "length": 4,
+          "value": 0
+        }
+      ],
+      "raw_hex": "3200004c00006002000000016002000000026004000000000003600400000000000460040000000000056004000000000006600400000000000760040000000000086004000000000009600400000000"
+    }
+  },
+  "mam": [
+    {
+      "id": "0x0000",
+      "name": "Remaining capacity in partition (MiB)",
+      "format": "binary",
+      "read_only": true,
+      "value": 2499053
+    },
+    {
+      "id": "0x0001",
+      "name": "Maximum capacity in partition (MiB)",
+      "format": "binary",
+      "read_only": true,
+      "value": 2499053
+    },
+    {
+      "id": "0x0002",
+      "name": "TapeAlert flags",
+      "format": "binary",
+      "read_only": true,
+      "value": 0
+    },
+    {
+      "id": "0x0003",
+      "name": "Load count",
+      "format": "binary",
+      "read_only": true,
+      "value": 1
+    },
+    {
+      "id": "0x0004",
+      "name": "MAM space remaining",
+      "format": "binary",
+      "read_only": true,
+      "value": 3062
+    },
+    {
+      "id": "0x0005",
+      "name": "Assigning organization (cartridge)",
+      "format": "ascii",
+      "read_only": true,
+      "value": "LTO-CVE"
+    },
+    {
+      "id": "0x0006",
+      "name": "Formatted density code",
+      "format": "binary",
+      "read_only": true,
+      "value": 90
+    },
+    {
+      "id": "0x0007",
+      "name": "Initialization count",
+      "format": "binary",
+      "read_only": true,
+      "value": 0
+    },
+    {
+      "id": "0x0008",
+      "name": "attribute",
+      "format": "ascii",
+      "read_only": true,
+      "value": ""
+    },
+    {
+      "id": "0x0009",
+      "name": "Volume change reference",
+      "format": "binary",
+      "read_only": true,
+      "value": 0
+    },
+    {
+      "id": "0x020A",
+      "name": "attribute",
+      "format": "ascii",
+      "read_only": true,
+      "value": "HP      HUJ6477BD8"
+    },
+    {
+      "id": "0x020B",
+      "name": "attribute",
+      "format": "ascii",
+      "read_only": true,
+      "value": "HP"
+    },
+    {
+      "id": "0x020C",
+      "name": "attribute",
+      "format": "ascii",
+      "read_only": true,
+      "value": "HP"
+    },
+    {
+      "id": "0x020D",
+      "name": "attribute",
+      "format": "ascii",
+      "read_only": true,
+      "value": "HP"
+    },
+    {
+      "id": "0x0220",
+      "name": "Total MiB written in medium life",
+      "format": "binary",
+      "read_only": true,
+      "value": 0
+    },
+    {
+      "id": "0x0221",
+      "name": "Total MiB read in medium life",
+      "format": "binary",
+      "read_only": true,
+      "value": 0
+    },
+    {
+      "id": "0x0222",
+      "name": "Total MiB written in current/last load",
+      "format": "binary",
+      "read_only": true,
+      "value": 0
+    },
+    {
+      "id": "0x0223",
+      "name": "Total MiB read in current/last load",
+      "format": "binary",
+      "read_only": true,
+      "value": 0
+    },
+    {
+      "id": "0x0224",
+      "name": "Logical position of first encrypted block",
+      "format": "binary",
+      "read_only": true,
+      "value": 18446744073709551615
+    },
+    {
+      "id": "0x0225",
+      "name": "Logical position of first unencrypted block after first encrypted",
+      "format": "binary",
+      "read_only": true,
+      "value": 18446744073709551615
+    },
+    {
+      "id": "0x0400",
+      "name": "Medium manufacturer",
+      "format": "ascii",
+      "read_only": true,
+      "value": "IBM"
+    },
+    {
+      "id": "0x0401",
+      "name": "Medium serial number",
+      "format": "ascii",
+      "read_only": true,
+      "value": "ET9UV4NH6L"
+    },
+    {
+      "id": "0x0402",
+      "name": "Medium length (m)",
+      "format": "binary",
+      "read_only": true,
+      "value": 846
+    },
+    {
+      "id": "0x0403",
+      "name": "Medium width (0.1 mm)",
+      "format": "binary",
+      "read_only": true,
+      "value": 127
+    },
+    {
+      "id": "0x0404",
+      "name": "Assigning organization",
+      "format": "ascii",
+      "read_only": true,
+      "value": "LTO-CVE"
+    },
+    {
+      "id": "0x0405",
+      "name": "Medium density code",
+      "format": "binary",
+      "read_only": true,
+      "value": 90
+    },
+    {
+      "id": "0x0406",
+      "name": "Medium manufacture date",
+      "format": "ascii",
+      "read_only": true,
+      "value": "20141022"
+    },
+    {
+      "id": "0x0407",
+      "name": "MAM capacity",
+      "format": "binary",
+      "read_only": true,
+      "value": 16384
+    },
+    {
+      "id": "0x0408",
+      "name": "Medium type",
+      "format": "binary",
+      "read_only": true,
+      "value": 0
+    },
+    {
+      "id": "0x0409",
+      "name": "Medium type information",
+      "format": "binary",
+      "read_only": true,
+      "value": 0
+    },
+    {
+      "id": "0x1000",
+      "name": "attribute",
+      "format": "binary",
+      "read_only": true,
+      "value": "dfd0e225473641424636423146554a4946494c4d000ec36300200000"
+    },
+    {
+      "id": "0x1001",
+      "name": "attribute",
+      "format": "binary",
+      "read_only": true,
+      "value": "dfd0e22547364142463642314554395556344e48364c0020"
+    }
+  ]
+}

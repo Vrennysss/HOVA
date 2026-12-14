@@ -1,0 +1,53 @@
+# Сборка и кэши Python
+dist/
+build/
+*.spec
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Данные программы и проверок: каталоги, образы лент, журналы, конфиги
+*.sqlite
+*.sqlite.bak-*
+*.tape
+hova_data/
+restored/
+trial_data/
+/tape_report*.json
+!docs/hardware-reports/*.json
+operations.jsonl*
+settings.json
+server.json
+hova.lock
+backups/
+*.log
+
+# Шрифты скачиваются скриптом tools/fetch_fonts.ps1
+gui/web/fonts/
+
+# Проприетарные драйверы (кладутся вручную перед сборкой)
+installer/drivers/qlogic/*
+!installer/drivers/qlogic/.gitkeep
+installer/drivers/hpe/*
+!installer/drivers/hpe/.gitkeep
+
+# Прошивка, локальные инструменты, IDE и ОС
+.pio/
+.claude/
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Временные макеты и первичные логи (в репозиторий не включаются)
+gui/mockup/
+отчеты первичные/

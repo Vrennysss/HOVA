@@ -1,0 +1,139 @@
+/* ---------- Мастер «Копии каталога»: слева сведения и реестр, справа шлюз флешек ---------- */
+.fl-deep{margin-left:14px}
+.fl-deep small{display:block;color:var(--ink2);font-weight:400;font-size:11.5px}
+.fl-banner{margin:0 0 14px}
+.fl-banner .note{align-items:flex-start}
+.flgrid{display:grid;grid-template-columns:minmax(0,1fr) var(--gw,392px);height:calc(100% + 40px);min-height:0;margin:-16px -20px -24px}
+.flmain{min-width:0;overflow:auto;padding:16px 20px 24px}
+.flgate{border-left:1px solid var(--line);background:var(--surface);overflow:auto;padding:16px 18px 22px;min-width:0}
+.flgate h3{font:600 17px var(--disp);margin:0 0 4px}
+.flgate .sub{color:var(--ink2);min-height:38px;margin:0 0 12px}
+.flgate [hidden]{display:none!important}
+.warn-t{color:var(--warn)}
+.fl-empty{color:var(--ink2);font-size:13px;padding:8px 2px}
+
+/* док-слоты: флешка въезжает в порт, когда её подключили */
+.fl-docks{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fl-dock{position:relative;height:232px;border-radius:12px;background:var(--sunk);border:1px solid var(--line);overflow:hidden;text-align:center;padding-top:14px;transition:border-color .3s,box-shadow .3s}
+.fl-dock .port{position:relative;margin:0 auto;width:70px;height:18px;border-radius:5px;background:#05080B;box-shadow:inset 0 2px 4px #000,0 0 0 2px var(--line2);z-index:2}
+.fl-dock .led{display:block;position:absolute;right:-24px;top:5px;width:8px;height:8px;border-radius:50%;background:var(--line2)}
+.fl-dock .fsvg{position:absolute;left:50%;top:22px;width:60px;margin-left:-30px;transform:translateY(112px);opacity:.28;transition:transform .7s cubic-bezier(.2,.9,.25,1),opacity .4s;z-index:1}
+.fl-dock .fsvg svg{display:block;width:100%}
+.fsvg .plug{fill:#B5C0CC}.fsvg .pin{fill:#27323E}.fsvg .body{fill:#2A3644;stroke:#445466;stroke-width:1.5}.fsvg .band{fill:var(--accent)}.fsvg .hole{fill:var(--sunk);stroke:#445466;stroke-width:1.5}
+.fl-dock[data-s=seen] .fsvg{transform:translateY(10px);opacity:1}
+.fl-dock[data-s=ok] .fsvg{transform:translateY(0);opacity:1}
+.fl-dock[data-s=seen] .led{background:var(--warn);box-shadow:0 0 9px var(--warn);animation:flblink .35s steps(2) infinite}
+.fl-dock[data-s=ok] .led{background:var(--ok);box-shadow:0 0 10px var(--ok)}
+.fl-dock[data-s=ok]{border-color:color-mix(in srgb,var(--ok) 55%,var(--line));box-shadow:0 0 24px color-mix(in srgb,var(--ok) 10%,transparent)}
+.fl-dock[data-w=work] .led{background:var(--accent);box-shadow:0 0 10px var(--accent);animation:flblink .8s steps(2) infinite}
+.fl-dock[data-w=work]{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
+.fl-dock[data-w=warn] .led{background:var(--warn);box-shadow:0 0 10px var(--warn)}.fl-dock[data-w=warn]{border-color:color-mix(in srgb,var(--warn) 55%,var(--line))}
+.fl-dock[data-w=bad] .led{background:var(--bad);box-shadow:0 0 10px var(--bad)}.fl-dock[data-w=bad]{border-color:color-mix(in srgb,var(--bad) 60%,var(--line))}
+@keyframes flblink{50%{opacity:.25}}
+.fl-dock .scan{position:absolute;left:0;right:0;height:44px;top:-44px;background:linear-gradient(transparent,color-mix(in srgb,var(--accent) 35%,transparent),transparent);opacity:0;z-index:3;pointer-events:none}
+.fl-dock[data-s=seen] .scan{opacity:1;animation:flscan 1.2s ease-in-out}
+@keyframes flscan{from{top:16px}to{top:226px}}
+.fl-dock .who{position:absolute;left:0;right:0;bottom:10px}
+.fl-dock .who b{display:block;font:600 14px var(--disp)}
+.fl-dock .ds{display:block;font-size:12px;color:var(--ink2);padding:0 8px;min-height:34px;line-height:1.3}
+.fl-dock[data-s=ok] .ds{color:var(--ok)}
+
+/* новые флешки, которые можно привязать */
+.fl-bindbox{display:grid;gap:8px;margin-top:12px}
+.fl-cand{display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--sunk);border:1px dashed var(--line2);border-radius:9px;padding:8px 10px;font-size:12.5px}
+.fl-cbtn{display:flex;gap:6px;flex:none}
+
+/* центральная панель: ожидание, отсчёт, ход, итог */
+.fl-arm{margin-top:14px;border-radius:12px;background:var(--sunk);border:1px solid var(--line);padding:14px;min-height:124px;display:grid;align-content:center;justify-items:center;text-align:center;gap:6px}
+.fl-arm .big{font:700 48px/1 var(--disp);color:var(--accent);text-shadow:0 0 24px color-mix(in srgb,var(--accent) 70%,transparent)}
+.fl-arm .pop{animation:flpop .5s cubic-bezier(.2,1.4,.4,1)}
+@keyframes flpop{from{transform:scale(1.4);opacity:.2}to{transform:none;opacity:1}}
+.fl-arm .st{font-weight:600}.fl-arm .pc{color:var(--ink2)}
+.fl-arm .acts{display:flex;gap:8px;margin-top:4px}
+.fl-pbar{width:100%;height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:6px 0 2px}
+.fl-pbar i{display:block;height:100%;background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 60%,#000),var(--accent));box-shadow:0 0 10px color-mix(in srgb,var(--accent) 60%,transparent);transition:width .4s}
+.done-mark{width:46px;height:46px;border-radius:50%;border:3px solid var(--ok);display:grid;place-items:center;color:var(--ok);font:700 22px var(--ui);box-shadow:0 0 22px color-mix(in srgb,var(--ok) 40%,transparent)}
+.done-mark.warn{border-color:var(--warn);color:var(--warn);box-shadow:0 0 22px color-mix(in srgb,var(--warn) 40%,transparent)}
+.done-mark.bad{border-color:var(--bad);color:var(--bad);box-shadow:0 0 22px color-mix(in srgb,var(--bad) 40%,transparent)}
+.done-mark path{stroke-dasharray:30;animation:fldraw .6s ease-out}
+@keyframes fldraw{from{stroke-dashoffset:30}}
+.fl-msg{color:var(--warn);font-size:12.5px;margin-top:10px;min-height:18px}
+.fl-two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.fl-two h5{font:600 12px var(--ui);color:var(--ink2);margin:0 0 6px}
+
+/* шаги */
+.fl-steps,.fl-gsteps{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.fl-gsteps{margin-top:12px}
+.fst{display:grid;grid-template-columns:20px 1fr;gap:8px;align-items:start;padding:5px 7px;border-radius:7px;background:var(--sunk);border-left:3px solid transparent;transition:background .25s,border-color .25s}
+.fst .si{width:20px;height:20px;display:grid;place-items:center}
+.fst .si svg{width:18px;height:18px;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.fst .c-pend{stroke:var(--ink3);fill:none}
+.fst .c-ring{stroke:currentColor}.fst .chk{stroke:currentColor;stroke-dasharray:24;stroke-dashoffset:0}
+.fst.just .chk{animation:fldraw2 .5s ease-out}
+.fst.just .c-ring{animation:fldraw2 .6s ease-out;stroke-dasharray:60}
+@keyframes fldraw2{from{stroke-dashoffset:24}to{stroke-dashoffset:0}}
+.fst[data-s=ok]{color:var(--ok);border-left-color:var(--ok)}
+.fst[data-s=warn]{color:var(--warn);border-left-color:var(--warn);background:var(--warn-soft)}
+.fst[data-s=bad]{color:var(--bad);border-left-color:var(--bad);background:var(--bad-soft)}
+.fst[data-s=run]{color:var(--accent);border-left-color:var(--accent);background:var(--accent-soft)}
+.fst[data-s=skip],.fst[data-s=pending]{color:var(--ink3)}
+.fst .sb{min-width:0}.fst .sb b{display:block;font-weight:600;font-size:12.5px;color:var(--ink)}
+.fst[data-s=pending] .sb b,.fst[data-s=skip] .sb b{color:var(--ink3);font-weight:500}
+.fst .sd{display:block;font-size:11.5px;color:var(--ink2);overflow-wrap:anywhere;line-height:1.35}
+.fst .sd:empty{display:none}
+.fst[data-s=warn] .sd,.fst[data-s=bad] .sd{color:var(--ink)}
+.sbar{display:none;height:3px;background:var(--line);border-radius:2px;margin-top:5px;overflow:hidden}
+.fst[data-s=run] .sbar{display:block}.sbar u{display:block;height:100%;background:var(--accent);transition:width .25s}
+.fl-spin{width:15px;height:15px;border:2.5px solid color-mix(in srgb,var(--accent) 30%,transparent);border-top-color:var(--accent);border-radius:50%;animation:flrot .8s linear infinite}
+@keyframes flrot{to{transform:rotate(360deg)}}
+
+/* отчёт */
+.fl-rep{border:1px solid var(--line);border-left:6px solid var(--ink);border-radius:var(--r-m);background:var(--surface);padding:18px 22px;margin-bottom:22px;animation:fl-rise .5s ease-out}
+@keyframes fl-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.fl-rep.ok{border-left-color:var(--ok)}.fl-rep.warn{border-left-color:var(--flag)}.fl-rep.bad{border-left-color:var(--bad)}
+.fl-rep h3{font-size:21px;margin-bottom:4px}
+.fl-repcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:14px 0}
+.fl-repcol h4{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.fl-repcol dl{display:grid;grid-template-columns:120px 1fr;gap:5px 10px;margin:0 0 10px}
+.fl-repcol dt{color:var(--ink2)}.fl-repcol dd{margin:0;overflow-wrap:anywhere}
+.mono{font-family:Consolas,"Cascadia Mono",monospace;font-size:12.5px}
+.fl-warns{margin:0 0 10px;padding-left:18px;color:var(--warn)}
+.fl-rep .acts{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+
+/* нижняя часть */
+.fl-cards{display:grid;gap:14px}
+.fl-card{border:1px solid var(--line);border-radius:var(--r-m);background:var(--surface);padding:12px 16px}
+.fl-card header{display:flex;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap}
+.fl-card .grow{flex:1}
+
+@media (max-width:1100px){
+  .flgrid{grid-template-columns:1fr;height:auto;margin:0}.flgate{border-left:0;border-top:1px solid var(--line)}
+  .fl-repcols{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  .fl-dock *,.fl-dock,.fl-arm *,.fl-rep,.st *{animation:none!important;transition:none!important}
+}
+
+/* ---------- Реестр флешек ---------- */
+.fl-regwrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-m);background:var(--surface);margin-bottom:8px}
+.fl-reg{width:100%;border-collapse:collapse;font-size:13px}
+.fl-reg th{text-align:left;font-weight:600;color:var(--ink2);padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.fl-reg td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.fl-reg tbody tr{cursor:pointer}.fl-reg tbody tr:hover{background:var(--sunk)}.fl-reg tbody tr:last-child td{border-bottom:0}
+.fl-reg tr.fl-retired{opacity:.72}
+.fl-reg .r{text-align:right}
+.fl-key{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--on-accent);font:700 13px var(--mark-font)}
+.bad-t{color:var(--bad);font-weight:700}
+.fl-spark{display:block;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.fl-spark circle{fill:var(--accent);stroke:none}.fl-spark.drop{stroke:var(--bad)}.fl-spark.drop circle{fill:var(--bad)}
+.fl-form{display:grid;gap:10px;min-width:0}
+.fl-form .field{display:grid;gap:3px}
+.fl-form textarea{background:var(--bg);border:1px solid var(--ink);border-radius:var(--r-s);padding:8px 10px;resize:vertical;font:inherit;color:inherit;min-width:0}
+.fl-dl{display:grid;grid-template-columns:150px 1fr;gap:3px 12px;margin:0;font-size:13px}.fl-dl dt{color:var(--ink2)}.fl-dl dd{margin:0;overflow-wrap:anywhere}
+.fl-chart{max-width:100%}.fl-chart .ax{stroke:var(--line);stroke-width:1}.fl-chart .ay{font:10px var(--sans);fill:var(--ink2)}
+.fl-chart .lr{fill:none;stroke:var(--accent);stroke-width:2}.fl-chart .lw{fill:none;stroke:var(--ink2);stroke-width:1.6;stroke-dasharray:4 3}
+.fl-chart circle{fill:var(--ok)}.fl-chart circle.lv-warn{fill:var(--flag)}.fl-chart circle.lv-bad{fill:var(--bad)}
+.lg{display:inline-block;width:16px;height:0;border-top:2px solid var(--accent);vertical-align:middle}.lg.lw{border-top:2px dashed var(--ink2)}
+.fl-events{list-style:none;margin:0;padding:0;max-height:170px;overflow:auto;display:grid;gap:3px;font-size:12.5px;border:1px solid var(--line);border-radius:var(--r-s);padding:6px 8px}
+.fl-events li{display:flex;gap:10px}.fl-events li.lv-warn{color:var(--warn)}.fl-events li.lv-bad{color:var(--bad)}
+.fl-dact{display:flex;justify-content:flex-start}
